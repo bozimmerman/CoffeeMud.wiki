@@ -13,7 +13,8 @@ Enjoy our humble codebase,
 
 || =News= 
 
-* [[Development|Official Development]] || =Installation= 
+* [[Development|Official Development]] 
+|| =Installation= 
 
 * [[Installation Guide]]
 * [[help|Help and Support]] ||
@@ -21,7 +22,8 @@ Enjoy our humble codebase,
 
 * [[Building|All About Building]]
 * [[feature_requests|Feature Requests]]
-* [[MUDListings|CoffeeMUD Systems In Use]] || =Contributing to CoffeeMud= 
+* [[MUDListings|CoffeeMUD Systems In Use]] 
+|| =Contributing to CoffeeMud= 
 
 * [[Modification]] - setting up a development environment, compiling ||
 
